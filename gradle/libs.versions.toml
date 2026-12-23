@@ -7,7 +7,7 @@ okhttp = "5.5.1"
 junit = "4.13.2"
 mockk = "1.14.13"
 robolectric = "4.18.1"
-json = "20260814"
+json = "20261213"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
